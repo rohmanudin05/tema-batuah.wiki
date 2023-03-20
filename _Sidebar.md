@@ -5,7 +5,6 @@
 - [[Beranda]]
 
 ### Install dan Update
-* [[Persiapan Install ]]
 * [[Install ]]
 * [[Install  Baru]]
 * [[Update ]]
