@@ -2070,9 +2070,9 @@
 				<ul>
 					<li>Setelah mengetahui kode kota yang ingin ditampilkan di widget, masukkan script di bawah ini ke dalam file <strong><code>desa/config/config.php</code></strong></li>
 
-				</ul>
-				<div class="highlight highlight-text-html-php notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="$config['kode_kota'] = 'ID_WILAYAH'; // contoh: (untuk kab. indramayu) $config['kode_kota'] = '1209';">
-					<pre><span class="pl-s1"><span class="pl-c1">$</span>config</span>[<span class="pl-s">'kode_kota'</span>] = <span class="pl-s">'ID_WILAYAH'</span>;
+</ul>
+<div class="highlight highlight-text-html-php notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="$config['kode_kota'] = 'ID_WILAYAH'; // contoh: (untuk kab. indramayu) $config['kode_kota'] = '1209';">
+<pre><span class="pl-s1"><span class="pl-c1">$</span>config</span>[<span class="pl-s">'kode_kota'</span>] = <span class="pl-s">'ID_WILAYAH'</span>;
 
 <span class="pl-c">// contoh: (untuk kab. indramayu)</span>
 <span class="pl-s1"><span class="pl-c1">$</span>config</span>[<span class="pl-s">'kode_kota'</span>] = <span class="pl-s">'687'</span>;</pre>
