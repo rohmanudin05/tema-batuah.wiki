@@ -2,7 +2,7 @@
 
 ### Fitur-fitur
 - [[Home]]
-- [[Beranda]]
+- [[Jadwa Shalat]]
 
 ### Install dan Update
 * [[Install ]]
