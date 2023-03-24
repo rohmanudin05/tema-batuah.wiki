@@ -4,11 +4,11 @@
 
 ### 🤔 Tema Batuah?
 
-OpenSID (https://github.com/OpenSID/OpenSID) adalah Sistem Informasi Desa (SID) yang sengaja dibuat supaya terbuka dan dapat dikembangkan bersama-sama oleh komunitas peduli SID.
+Tema Batuah adalah salah satu tema premium OpenSID yang sengaja dibuat supaya tampilan OpenSID menjadi lebih menarik dan keren, sehingga masyarakat/warganet merasa nyaman ketika membaca/melihat artikel web desanya.
 
-**SID diharapkan dapat membantu pemerintah desa dalam beberapa hal berikut:**
+**TEMA BATUAH diharapkan dapat membantu pemerintah desa dalam beberapa hal berikut:**
 
-- Kantor Desa lebih efisien dan efektif
-- Pemerintah Desa lebih transparan dan akuntabel
-- Layanan Publik lebih baik
-- Warga mendapat akses lebih baik pada informasi desa
+- Website SID menjadi enak di pandang mata
+- Tampilan Lebih Responsive
+- Bisa Custom Link-Link yang di inginkan Pemdes
+- Banyak Piliha Warna dll.
