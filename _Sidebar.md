@@ -2,12 +2,7 @@
 
 ### Fitur-fitur
 - [[Home]]
-- [[Jadwa Shalat]]
+- [[Jadwal Shalat]]
 
 ### Install dan Update
-* [[Install ]]
-* [[Install  Baru]]
-* [[Update ]]
-* [[Memasang Jaringan Lokal]]
-* [[Install  Online]]
-* [[Website  Demo Mode]]
+* [[Update Tema]]
