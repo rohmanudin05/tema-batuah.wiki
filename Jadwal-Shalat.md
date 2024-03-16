@@ -5,7 +5,7 @@
 			<div class="markdown-body">
 				<p>Untuk mengubah jadwal sholat sesuai kabupaten setempat dapat dilakukan dengan mengikuti langkah-langkah berikut:</p>
 				<ul>
-					<li>Temukan kode kota atau kabupaten di tabel berikut</li>
+			<li>Temukan kode kota atau kabupaten di tabel berikut</li>
 				</ul>
 				<table role="table">
 					<thead>
@@ -213,7 +213,7 @@
                         </tr>
                         <tr>
                         <td>1227</td>
-                        td>KOTA TASIKMALAYA</td>
+                        <td>KOTA TASIKMALAYA</td>
                         </tr>
                         <tr>
                         <td>1301</td>
@@ -2079,10 +2079,9 @@
                         <td>KOTA PANGKAL PINANG</td>
                         </tr>
 
-        </tbody>
-				</table>
-				<ul>
-					<li>Setelah mengetahui kode kota yang ingin ditampilkan di widget, masukkan script di bawah ini ke dalam file <strong><code>desa/config/config.php</code></strong></li>
+</table>
+	<ul>
+<li>Setelah mengetahui kode kota yang ingin ditampilkan di widget, masukkan script di bawah ini ke dalam file <strong><code>desa/config/config.php</code></strong></li>
 
 </ul>
 <div class="highlight highlight-text-html-php notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="$config['kode_kota'] = 'ID_WILAYAH'; // contoh: (untuk kab. indramayu) $config['kode_kota'] = '1209';">
