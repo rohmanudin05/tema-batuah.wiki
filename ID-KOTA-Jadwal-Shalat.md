@@ -2088,7 +2088,7 @@
 <pre><span class="pl-s1"><span class="pl-c1">$</span>config</span>[<span class="pl-s">'kode_kota'</span>] = <span class="pl-s">'ID_WILAYAH'</span>;
 
 <span class="pl-c">// contoh: (untuk kab. indramayu)</span>
-<span class="pl-s1"><span class="pl-c1">$</span>config</span>[<span class="pl-s">'kode_kota'</span>] = <span class="pl-s">'687'</span>;</pre>
+<span class="pl-s1"><span class="pl-c1">$</span>config</span>[<span class="pl-s">'kode_kota'</span>] = <span class="pl-s">'1209'</span>;</pre>
 				</div>
 			</div>
 		</div>
