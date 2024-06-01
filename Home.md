@@ -1,5 +1,6 @@
-[batuah](https://github.com/rohmanudin05/wiki/wiki/Home)<h1 align="center">Selamat datang di Panduan Tema Batuah OpenSID! 👋</h1>
+<h1 align="center">Selamat datang di Panduan Tema Batuah OpenSID! 👋</h1>
 
+<!--img width="350" alt="image" src="https://raw.githubusercontent.com/rohmanudin05/temabatuah/main/logo/frontend.png"-->
 ![readme-image](https://raw.githubusercontent.com/rohmanudin05/temabatuah/main/logo/frontend.png "OpenSID membantu penanggulangan COVID-19")
 
 ### 🤔 Tema Batuah?
