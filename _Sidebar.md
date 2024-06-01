@@ -3,6 +3,7 @@
 ### Fitur-fitur
 - [[Home]]
 - [[Jadwal Shalat]]
+- [Readme.md](https://github.com/rohmanudin05/jadwal-shalat/wiki/README.md)
 
 ### Install dan Update
 * [[Update Tema]]
