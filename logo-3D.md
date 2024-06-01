@@ -1,6 +1,6 @@
 <h1 align="center">Cara Pasang Logo 3D di Tema Batuah! 👋</h1>
 
-# **LOGO**
+**LOGO**
 <br>
 Secara default, logo yang tampil adalah yang di setting dari admin OpenSID.
 Jika menggunakan logo format gif, silahkan upload file logo ke folder : desa, dengan nama dan ekstensi (harus) : logo.gif
