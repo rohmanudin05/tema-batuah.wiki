@@ -4,6 +4,7 @@
 - [[Home]]
 - [[Jadwal Shalat]]
 - [Readme.md](https://github.com/rohmanudin05/jadwal-shalat/wiki/README.md)
+- [Logo 3D](https://github.com/rohmanudin05/petunjuk/wiki/logo-3D)
 
 ### Install dan Update
 * [[Update Tema]]
